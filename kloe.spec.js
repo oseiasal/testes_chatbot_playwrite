@@ -23,8 +23,4 @@ test('Entrando na Kloe', async ({ page }) => {
   // Verify the message was sent (input should be empty)
   await expect(input).toBeEmpty();
 
-  
-  // Esses dois últimos são só para travar na hora do desenvolvimento do teste
-  await expect(iframe.locator('text=informe seu CNPJ')).toBeVisible();
-  await page.waitForTimeout(15000);
 });
